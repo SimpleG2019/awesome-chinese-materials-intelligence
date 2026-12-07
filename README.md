@@ -1,7 +1,7 @@
-# SinoTechIntel: China Advanced Materials, Wide-Bandgap Semiconductors, Superalloys, Metallurgy & Aerospace Structures R&D Dataset (30-Column V2.1 Sample & 14,830-Paper Catalog)
+# SinoTechIntel: China Advanced Materials, Wide-Bandgap Semiconductors, Superalloys, Metallurgy & Aerospace Structures R&D Dataset (30-Column V2.1 Sample & 18,247-Paper Catalog)
 
 > **🚀 FULL PRODUCTION DATASET (`.PARQUET` / `.JSONL.GZ`), REMOTE MCP & SELF-SERVE LICENSING AT [SINOTECHINTEL.COM](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=pricing_cta):**
-> - **Official Portal & Search Engine (`14,830` Live Published Papers):** [**https://sinotechintel.com**](https://sinotechintel.com?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=portal_home)
+> - **Official Portal & Search Engine (`18,247` Live Published Papers):** [**https://sinotechintel.com**](https://sinotechintel.com?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=portal_home)
 > - **Remote MCP Server for Claude / Cursor / AI Agents (`20 free calls/day`):** Endpoint `https://sinotechintel.com/mcp` | [**1-Click Setup Guide (`/mcp-connect`)**](https://sinotechintel.com/mcp-connect?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=mcp_connect)
 > - **Full SinoTechIntel V2.1 Corpus (`8,610` Papers | `14,997` Empirical Tables | `33,533` SFT Q&As) & 5-Vertical Master Corpus (`39,622` V2.1 Papers | `70,942` Tables | `154,746` SFT Q&As):** [**https://sinotechintel.com/pricing**](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=pricing_cta)
 > - **Unlock Original Chinese PDF + Clean AI Markdown (`.md`) (`$2.99` single / `$19` Pro-50 / `$99` Unlimited Lab + Bulk CSV):** [**https://sinotechintel.com/pricing**](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=pricing_cta)
@@ -28,7 +28,7 @@
 | Feature / Asset | This GitHub Sample (`100 Rows`) | Full SinoTechIntel Vertical Corpus ([`sinotechintel.com/pricing`](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=pricing_cta)) | Complete 5-Vertical Master Corpus ([`sinotechintel.com/pricing`](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=pricing_cta)) |
 | :--- | :---: | :---: | :---: |
 | **Verified V2.1 Papers (2024–2026)** | 100 papers | **8,610 papers** (45 journals) | **39,622 papers** (198 core journals) |
-| **Live Portal Search Archive** | 100 samples | **14,830 live papers** | **71,698 live papers** |
+| **Live Portal Search Archive** | 100 samples | **18,247 live papers** | **95,183 live papers** |
 | **Extracted English Empirical Tables (`Markdown` & `JSON`)** | ~185 tables | **14,997 tables** | **70,942 tables** |
 | **Quantitative Measurement Cells** | ~3,000 cells | **226,543 numeric cells** | **1,150,670 numeric cells** |
 | **Domain-Expert SFT Q&A Pairs (`qa_pairs_json`)** | ~400 Q&As | **33,533 Q&A pairs** | **154,746 Q&A pairs** |
@@ -48,13 +48,13 @@ Query live SinoTechIntel papers, Topic Hubs, and empirical measurement tables di
 
 ---
 
-## 4. Complete 5-Vertical SinoDeepTech Ecosystem (`39,622` V2.1 Papers | `71,698` Live Archive Papers)
+## 4. Complete 5-Vertical SinoDeepTech Ecosystem (`39,622` V2.1 Papers | `95,183` Live Archive Papers)
 
-1. [**SinoGreenTech.com**](https://sinogreentech.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinogreentech) — Clean Energy, Solid-State EV Batteries, Perovskite Solar PV, Hydrogen & Smart Grid (`10,708` V2.1 papers | `19,709` tables | `41,587` SFT Q&As | `18,840` live archive docs)
-2. [**SinoTechIntel.com**](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinotechintel) — Advanced Materials, Wide-Bandgap Semiconductors, Superalloys, Metallurgy & Aerospace Structures (`8,610` V2.1 papers | `14,997` tables | `33,533` SFT Q&As | `14,830` live archive docs)
-3. [**SinoBioData.com**](https://sinobiodata.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinobiodata) — Biomedicine, Clinical Oncology, Cellular Therapeutics, Pharmacology & Natural Products (`8,198` V2.1 papers | `14,144` tables | `32,201` SFT Q&As | `13,626` live archive docs)
-4. [**SinoAILab.com**](https://sinoailab.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinoailab) — Artificial Intelligence, Autonomous Robotics, UAV Guidance, Radar & Control Systems (`6,939` V2.1 papers | `12,120` tables | `27,000` SFT Q&As | `13,447` live archive docs)
-5. [**SinoAgriTech.com**](https://sinoagritech.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinoagritech) — Smart Agriculture, CRISPR Crop Genomics, Precision Farming, Livestock Nutrition & Food Engineering (`5,167` V2.1 papers | `9,972` tables | `20,425` SFT Q&As | `10,955` live archive docs)
+1. [**SinoGreenTech.com**](https://sinogreentech.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinogreentech) — Clean Energy, Solid-State EV Batteries, Perovskite Solar PV, Hydrogen & Smart Grid (`10,708` V2.1 papers | `19,709` tables | `41,587` SFT Q&As | `27,690` live archive docs)
+2. [**SinoTechIntel.com**](https://sinotechintel.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinotechintel) — Advanced Materials, Wide-Bandgap Semiconductors, Superalloys, Metallurgy & Aerospace Structures (`8,610` V2.1 papers | `14,997` tables | `33,533` SFT Q&As | `18,247` live archive docs)
+3. [**SinoBioData.com**](https://sinobiodata.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinobiodata) — Biomedicine, Clinical Oncology, Cellular Therapeutics, Pharmacology & Natural Products (`8,198` V2.1 papers | `14,144` tables | `32,201` SFT Q&As | `17,494` live archive docs)
+4. [**SinoAILab.com**](https://sinoailab.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinoailab) — Artificial Intelligence, Autonomous Robotics, UAV Guidance, Radar & Control Systems (`6,939` V2.1 papers | `12,120` tables | `27,000` SFT Q&As | `16,235` live archive docs)
+5. [**SinoAgriTech.com**](https://sinoagritech.com/pricing?utm_source=github&utm_medium=open_catalog&utm_campaign=phase1_catalog&utm_content=ecosystem_sinoagritech) — Smart Agriculture, CRISPR Crop Genomics, Precision Farming, Livestock Nutrition & Food Engineering (`5,167` V2.1 papers | `9,972` tables | `20,425` SFT Q&As | `15,517` live archive docs)
 
 ---
 
